@@ -4,9 +4,9 @@
 
 受奥莉安多委托创作，设计与编码：武乙凌薇。感谢奥莉安多提供的样本数据和改善建议。
 
-开源协议：GNU Affero General Public License v3.0 或更新版本（[LICENSE](LICENSE)）。源代码：<https://github.com/lsy-404/vocal-score>。本仓库以固定提交的子模块形式由 [Tiny Projects](https://github.com/lsy-404/tiny) 构建发布，2026-10-17 之前的历史从 Tiny 的 `apps/vocal-score/` 拆分而来。
+许可协议：AGPLNC-1.0（[LICENSE](LICENSE)）。源代码：<https://github.com/lsy-404/vocal-score>。本仓库以固定提交的子模块形式由 [Tiny Projects](https://github.com/lsy-404/tiny) 构建发布，2026-10-17 之前的历史从 Tiny 的 `apps/vocal-score/` 拆分而来。
 
-在仓库根目录使用 Node.js 22.13 或更新版本与 pnpm 10.34.6：
+在仓库根目录使用 Node.js 22.13与 pnpm 10.34.6：
 
 ```sh
 pnpm install --frozen-lockfile
@@ -61,8 +61,8 @@ pnpm check
 
 织音机 Copyright (C) 2026 lsy-404
 
-本程序是自由软件：你可以依照自由软件基金会发布的 GNU Affero 通用公共许可证第 3 版或（由你选择）任何更新版本再发布和/或修改它。发布本程序是希望它有用，但不提供任何担保，甚至不含适销性或特定用途适用性的默示担保。详见 [LICENSE](LICENSE)（AGPL-3.0 英文原文）。
+本程序依据 [AGPLNC-1.0](LICENSE) 授权，不提供任何担保。
 
-织音机作为网页服务提供，按 AGPL 第 13 条，界面侧栏底部的“织音机源代码”链接指向对应源代码：<https://github.com/lsy-404/vocal-score>。修改后通过网络向他人提供服务时，也需要向这些用户提供修改后的源代码。
+织音机作为网页服务提供，按 AGPLNC-1.0 第 13 条，界面侧栏底部的“织音机源代码”链接指向对应源代码：<https://github.com/lsy-404/vocal-score>。修改后通过网络向他人提供服务时，也需要向这些用户提供修改后的源代码。
 
-所用第三方组件的许可均与 AGPL-3.0 兼容：OpenSheetMusicDisplay（BSD-3-Clause）、Platform Kit Fluent 与改编自 UtaFormatix3 的格式读取（Apache-2.0）、Vue、Vue I18n、Pinyin Pro、jsPDF、fflate、fzstd、Tonal（MIT）、yaml（ISC）；各自的许可全文保留在 `public/vendor/`。`apps/cassie` 等仓库内其他作品不在本许可范围内，保留各自的许可与署名。
+所用第三方组件的许可如下：OpenSheetMusicDisplay（BSD-3-Clause）、Platform Kit Fluent 与改编自 UtaFormatix3 的格式读取（Apache-2.0）、Vue、Vue I18n、Pinyin Pro、jsPDF、fflate、fzstd、Tonal（MIT）、yaml（ISC）；各自的许可全文保留在 `public/vendor/`。`apps/cassie` 等仓库内其他作品不在本许可范围内，保留各自的许可与署名。
